@@ -91,7 +91,7 @@ const programmes = [
     number: '04',
     title: 'Family & Community Reintegration',
     subtitle: 'Restoring Families & Communities',
-    img: '/images/community-2.jpg',
+    img: '/images/backround-slider-image.png',
     lead: 'Successful rehabilitation extends beyond the Correctional Centre. ROTSTAR works with families, communities and employers to ensure offenders return to society ready to contribute productively.',
     desc: 'A person who is reconnected with their family, who has children waiting for them, employers ready to take them on and communities prepared to accept them, is a person with every reason not to return to prison. ROTSTAR builds these bridges before release, not after.',
     activities: [
@@ -123,7 +123,7 @@ export default function ProgrammesPage() {
         style={{ paddingTop: '10rem', paddingBottom: '7rem' }}
       >
         <div className="absolute inset-0">
-          <Image src="/images/sport-2.jpg" alt="ROTSTAR programmes" fill className="object-cover" />
+          <Image src="/images/sports3.jpeg" alt="ROTSTAR programmes" fill className="object-cover" />
           <div className="absolute inset-0 bg-gradient-to-r from-charcoal/95 via-charcoal/85 to-dcs-green-dark/60" />
         </div>
         <div className="relative max-w-7xl mx-auto">

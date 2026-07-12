@@ -34,7 +34,7 @@ export default function ImpactPage() {
         style={{ paddingTop: '10rem', paddingBottom: '7rem' }}
       >
         <div className="absolute inset-0">
-          <Image src="/images/community-2.jpg" alt="ROTSTAR impact" fill className="object-cover" />
+          <Image src="/images/backround-slider-image.png" alt="ROTSTAR impact" fill className="object-cover" />
           <div className="absolute inset-0 bg-gradient-to-r from-charcoal/95 via-charcoal/85 to-dcs-green-dark/60" />
         </div>
         <div className="relative max-w-7xl mx-auto">

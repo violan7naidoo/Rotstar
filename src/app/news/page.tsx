@@ -51,7 +51,7 @@ const articles = [
     href: '#',
   },
   {
-    img: '/images/community-2.jpg',
+    img: '/images/backround-slider-image.png',
     category: 'Community',
     date: 'June 2026',
     title: 'ROTSTAR Seeks Corporate Sponsors for Section 18A-Eligible Rehabilitation Programmes',
