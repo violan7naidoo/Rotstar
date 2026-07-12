@@ -7,21 +7,21 @@ import { FiArrowRight } from 'react-icons/fi'
 
 export const metadata: Metadata = {
   title: 'Our Impact',
-  description: 'Measuring ROTSTAR\'s rehabilitation outcomes — how sport, training and recreation are reducing repeat offending and transforming lives in South Africa.',
+  description: 'Measuring ROTSTAR\'s rehabilitation outcomes, how sport, training and recreation are reducing repeat offending and transforming lives in South Africa.',
 }
 
 const stats = [
   { value: 150, suffix: '+', label: 'Programme Participants', desc: 'Individuals reached through our sports and training initiatives' },
   { value: 3, suffix: '', label: 'Core Programmes', desc: 'Sport, skills development and family reintegration' },
   { value: 5, suffix: '', label: 'Events Planned for 2026', desc: 'Soccer leagues, dance competitions and Family Days' },
-  { value: 80, suffix: '%', label: 'SA Repeat Offending Rate', desc: 'The national crisis ROTSTAR is actively working to reduce' },
+  { value: 150, suffix: '+', label: 'Offenders Directly Impacted', desc: 'Lives being changed through structured rehabilitation' },
 ]
 
 const impactModel = [
-  { step: '01', title: 'Sport Replaces Gangs', desc: 'Structured sport gives offenders identity, belonging and purpose — without the gang.' },
+  { step: '01', title: 'Sport Replaces Gangs', desc: 'Structured sport gives offenders identity, belonging and purpose, without the gang.' },
   { step: '02', title: 'Training Builds Skills', desc: 'Vocational and life skills open legitimate employment pathways after release.' },
   { step: '03', title: 'Recovery Breaks Addiction', desc: 'Substance abuse support removes the cycle that drives most repeat offending.' },
-  { step: '04', title: 'Families Are Restored', desc: 'Reconnected fathers and families create the strongest barrier against return to crime.' },
+  { step: '04', title: 'Families Are Restored', desc: 'Reconnected parents and families create the strongest barrier against return to crime.' },
   { step: '05', title: 'Communities Become Safer', desc: 'Each successful reintegration makes the entire community safer and more stable.' },
 ]
 
@@ -47,7 +47,7 @@ export default function ImpactPage() {
               Our <span className="text-dcs-gold">Impact</span>
             </h1>
             <p className="font-body text-cream/70 text-xl max-w-2xl leading-relaxed">
-              Every session, every match, every skill learned — each one reduces the probability that an offender returns to crime. This is how we measure success.
+              Every session, every match, every skill learned, each one reduces the probability that an offender returns to crime. This is how we measure success.
             </p>
           </FadeIn>
         </div>
@@ -83,13 +83,16 @@ export default function ImpactPage() {
             <span className="text-prison-orange font-heading font-bold text-sm tracking-[0.3em] uppercase">The Problem</span>
             <h2 className="font-heading font-black text-4xl text-cream mt-5 mb-6">South Africa&apos;s Repeat Offending Crisis</h2>
             <p className="font-body text-cream/70 leading-relaxed mb-7">
-              South Africa&apos;s repeat offending rate exceeds <strong className="text-cream">80%</strong>. Without practical skills, structured support and positive community ties, the majority of released offenders return to crime within years — or months.
+              South Africa continues to experience one of the highest repeat offending rates in the world, with
+              studies placing it <strong className="text-cream">between 55% and 90%</strong>. Without practical
+              skills, structured support and positive community ties, many released offenders return to crime
+              within years, or months.
             </p>
             <p className="font-body text-cream/70 leading-relaxed mb-7">
-              The cost is enormous — to taxpayers, to correctional services, to communities, and most painfully, to the families caught in the cycle. Children grow up without fathers. Partners endure repeated loss. Communities remain unsafe.
+              The cost is enormous, to taxpayers, to correctional services, to communities, and most painfully, to the families caught in the cycle. Children grow up without a parent. Partners endure repeated loss. Communities remain unsafe.
             </p>
             <p className="font-body text-cream/70 leading-relaxed mb-6">
-              <strong className="text-cream">ROTSTAR is part of the solution.</strong> By addressing the root causes — idleness, gang belonging, addiction, hopelessness — we give offenders a genuine reason to choose a different path.
+              <strong className="text-cream">ROTSTAR is part of the solution.</strong> By addressing the root causes (idleness, gang belonging, addiction, hopelessness), we give offenders a genuine reason to choose a different path.
             </p>
             <div className="p-7 rounded-xl bg-prison-orange/10 border border-prison-orange/25">
               <p className="font-heading font-bold text-prison-orange text-lg">Our Formula</p>
@@ -119,7 +122,7 @@ export default function ImpactPage() {
               <span className="text-dcs-gold font-heading font-bold text-sm tracking-[0.3em] uppercase">How Change Happens</span>
               <h2 className="font-heading font-black text-4xl sm:text-5xl text-cream mt-5">Our Impact Model</h2>
               <p className="mt-4 font-body text-cream/60 max-w-2xl mx-auto">
-                Each step builds on the last. Together they create lasting, measurable transformation — for the individual, the family, and the community.
+                Each step builds on the last. Together they create lasting, measurable transformation, for the individual, the family, and the community.
               </p>
             </div>
           </FadeIn>
@@ -163,9 +166,9 @@ export default function ImpactPage() {
             {[
               '/images/sport-1.jpg',
               '/images/hero-1.jpg',
-              '/images/event-2.jpg',
+              '/images/sports2.jpeg',
               '/images/community-1.jpg',
-              '/images/training-1.jpg',
+              '/images/Zulu-dance2.jpeg',
               '/images/hero-2.jpg',
             ].map((img, i) => (
               <FadeIn key={img} delay={i * 0.07}>

@@ -11,19 +11,19 @@ export const metadata: Metadata = {
 
 const articles = [
   {
-    img: '/images/event-1.jpg',
+    img: '/images/Zulu-dance4.jpeg',
     category: 'Events',
     date: 'June 2026',
     title: 'ROTSTAR Plans Landmark Zulu Dance Competition for November 2026',
-    excerpt: 'We are actively seeking R40,000 in sponsorship to host a Zulu dance competition inside correctional facilities — a groundbreaking event that will introduce ROTSTAR to inmates and Correctional Services management across KwaZulu-Natal.',
+    excerpt: 'We are actively seeking R40,000 in sponsorship to host a Zulu dance competition inside correctional facilities, a groundbreaking event that will introduce ROTSTAR to inmates and Correctional Services management across KwaZulu-Natal.',
     href: '#',
   },
   {
     img: '/images/community-1.jpg',
     category: 'Events',
     date: 'June 2026',
-    title: 'Family Day Coming in November — Reconnecting Parents and Children',
-    excerpt: 'ROTSTAR is organising a Family Day event for November 2026. This powerful initiative reconnects incarcerated parents with their children — one of the most effective tools for reducing the emotional trauma that drives re-offending.',
+    title: 'Family Day Coming in November: Reconnecting Parents and Children',
+    excerpt: 'ROTSTAR is organising a Family Day event for November 2026. This powerful initiative reconnects incarcerated parents with their children, one of the most effective tools for reducing the emotional trauma that drives re-offending.',
     href: '#',
   },
   {
@@ -35,18 +35,18 @@ const articles = [
     href: '#',
   },
   {
-    img: '/images/training-1.jpg',
+    img: '/images/desk.jpeg',
     category: 'Programmes',
     date: 'June 2026',
-    title: 'Vocational Training Courses Now Offered — Including Computer Literacy and Electrical Skills',
-    excerpt: 'ROTSTAR has launched vocational training courses including computer literacy, electrical courses, aluminium manufacturing and performing arts with formal certificates — equipping offenders with skills for post-release employment.',
+    title: 'Vocational Training Courses Now Offered: Including Computer Literacy and Electrical Skills',
+    excerpt: 'ROTSTAR has launched vocational training courses including computer literacy, electrical courses, aluminium manufacturing and performing arts with formal certificates, equipping offenders with skills for post-release employment.',
     href: '#',
   },
   {
     img: '/images/hero-1.jpg',
     category: 'Organisation',
     date: 'June 2026',
-    title: 'ROTSTAR NPC Officially Registered — NPC Reg: 2026/499219/08',
+    title: 'ROTSTAR NPC Officially Registered, NPC Reg: 2026/499219/08',
     excerpt: 'ROTSTAR NPC is officially registered as a South African Non-Profit Company. With NPC registration number 2026/499219/08, we are now actively building partnerships with correctional services, corporate sponsors and community organisations.',
     href: '#',
   },
@@ -84,7 +84,7 @@ export default function NewsPage() {
               News & <span className="text-dcs-gold">Updates</span>
             </h1>
             <p className="font-body text-cream/70 text-xl max-w-2xl leading-relaxed">
-              The latest from ROTSTAR — programme launches, event announcements and the stories of change happening inside South African correctional facilities.
+              The latest from ROTSTAR: programme launches, event announcements and the stories of change happening inside South African correctional facilities.
             </p>
           </FadeIn>
         </div>

@@ -6,7 +6,7 @@ import { FiArrowRight, FiCheck } from 'react-icons/fi'
 
 export const metadata: Metadata = {
   title: 'Programmes | ROTSTAR NPC',
-  description: "Explore ROTSTAR's four rehabilitation pillars — Sports Development, Skills Development, Recreation & Culture, and Family & Community Reintegration.",
+  description: "Explore ROTSTAR's four rehabilitation pillars: Sports Development, Skills Development, Recreation & Culture, and Family & Community Reintegration.",
 }
 
 const programmes = [
@@ -14,9 +14,9 @@ const programmes = [
     number: '01',
     title: 'Sports Development',
     subtitle: 'Sport Over Gangsterism',
-    img: '/images/sport-2.jpg',
-    lead: 'We give offenders something meaningful to train for and compete in — replacing idleness, gangsterism and drug abuse with discipline, teamwork and achievement.',
-    desc: 'ROTSTAR uses structured sporting activities to build the mental and physical discipline that prevents re-offending. When an offender has a team to train with, goals to chase and matches to win, the pull of the gang loses its power. Our sports programmes are open to all offenders regardless of background.',
+    img: '/images/sports2.jpeg',
+    lead: 'We give offenders something meaningful to train for, compete in and support their teams, replacing idleness, gangsterism and drug abuse with discipline, teamwork and achievement.',
+    desc: 'ROTSTAR uses structured sporting and recreational activities to build the mental and physical discipline that prevents re-offending. When offenders have a team to train with, goals to chase, matches to win and team support, the pull of the gang loses its power. Our sports programmes are open to all offenders regardless of background.',
     activities: [
       'Soccer',
       'Netball',
@@ -33,15 +33,15 @@ const programmes = [
       'Mental wellbeing and stress management',
       'Self-esteem and personal confidence',
     ],
-    sponsorNote: 'We are seeking sponsors for sports equipment, team kits, balls, boots and tournament hosting.',
+    sponsorNote: 'We are seeking sponsors for financial support, sports and recreational equipment, team kits, training equipment, skills sponsorship and second-chance partners.',
   },
   {
     number: '02',
     title: 'Skills Development',
     subtitle: 'Accredited Training for Employment',
-    img: '/images/training-1.jpg',
-    lead: 'SETA-approved accredited training programmes leading to nationally recognised certificates — giving offenders practical skills to improve their employment opportunities after release.',
-    desc: 'Without employment opportunities, release from prison often leads straight back to crime. ROTSTAR provides access to industry-relevant SETA-approved vocational training. These are not just courses — they are pathways to legitimate income and productive futures. All programmes lead to nationally recognised qualifications.',
+    img: '/images/desk2.jpeg',
+    lead: 'SETA-approved accredited training programmes leading to nationally recognised certificates, giving offenders practical skills to improve their employment opportunities after release.',
+    desc: 'Without employment opportunities, release from prison often leads straight back to crime. ROTSTAR provides access to industry-relevant SETA-approved vocational training. These are not just courses, they are pathways to legitimate income and productive futures. All programmes lead to nationally recognised qualifications.',
     activities: [
       'Aluminium Windows & Doors',
       'Forklift Operator Training',
@@ -68,8 +68,8 @@ const programmes = [
     number: '03',
     title: 'Recreation & Culture',
     subtitle: 'Identity, Pride & Belonging',
-    img: '/images/event-1.jpg',
-    lead: 'Cultural expression gives participants identity, pride and a sense of belonging — powerful alternatives to gang identity and destructive behaviour.',
+    img: '/images/Zulu-dance3.jpeg',
+    lead: 'Cultural expression gives participants identity, pride and a sense of belonging, powerful alternatives to gang identity and destructive behaviour.',
     desc: 'Our recreational and cultural programmes give offenders a source of pride and belonging that does not depend on gang affiliation. Traditional Zulu dancing and Isicathamiya connect participants to their heritage, build team discipline, and provide creative expression that displaces negative behaviour with something meaningful and beautiful.',
     activities: [
       'Traditional Zulu Dancing',
@@ -93,14 +93,14 @@ const programmes = [
     subtitle: 'Restoring Families & Communities',
     img: '/images/community-2.jpg',
     lead: 'Successful rehabilitation extends beyond the Correctional Centre. ROTSTAR works with families, communities and employers to ensure offenders return to society ready to contribute productively.',
-    desc: 'A person who is reconnected with their family — who has children waiting for them, employers ready to take them on and communities prepared to accept them — is a person with every reason not to return to prison. ROTSTAR builds these bridges before release, not after.',
+    desc: 'A person who is reconnected with their family, who has children waiting for them, employers ready to take them on and communities prepared to accept them, is a person with every reason not to return to prison. ROTSTAR builds these bridges before release, not after.',
     activities: [
       'Family Workshops',
       'Community Awareness Programmes',
       'Mentorship',
       'Employer Partnerships',
       'Post-release Support',
-      'Father-Child Reconnection Events',
+      'Parent-Child Reconnection Events',
     ],
     outcomes: [
       'Restored family relationships',
@@ -136,8 +136,8 @@ export default function ProgrammesPage() {
               Our <span className="text-dcs-gold">Programmes</span>
             </h1>
             <p className="font-body text-cream/70 text-xl max-w-2xl leading-relaxed">
-              Four pillars of rehabilitation — Sports Development, Skills Development, Recreation &amp; Culture,
-              and Family &amp; Community Reintegration — each designed to transform lives from the inside out.
+              Four pillars of rehabilitation: Sports Development, Skills Development, Recreation &amp; Culture,
+              and Family &amp; Community Reintegration, each designed to transform lives from the inside out.
             </p>
           </FadeIn>
         </div>

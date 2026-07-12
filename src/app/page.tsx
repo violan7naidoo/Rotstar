@@ -2,8 +2,7 @@ import type { Metadata } from 'next'
 import Image from 'next/image'
 import Link from 'next/link'
 import FadeIn from '@/components/ui/FadeIn'
-import AnimatedCounter from '@/components/ui/AnimatedCounter'
-import { FiArrowRight, FiUsers, FiHeart, FiShield, FiAward, FiBookOpen, FiMusic } from 'react-icons/fi'
+import { FiArrowRight, FiBookOpen, FiMusic } from 'react-icons/fi'
 import { GiFamilyHouse } from 'react-icons/gi'
 import { MdOutlineSportsSoccer } from 'react-icons/md'
 
@@ -15,19 +14,19 @@ const pillars = [
   {
     icon: MdOutlineSportsSoccer,
     title: 'Sports Development',
-    desc: 'Structured sport builds discipline, teamwork and confidence — giving offenders something meaningful to train for and compete in, replacing idleness with purpose and achievement.',
+    desc: 'Structured sport builds discipline, teamwork and confidence, giving offenders something meaningful to train for and compete in. It keeps offenders entertained and builds a sense of brotherhood through team support, replacing idleness with purpose and achievement.',
     href: '/programmes',
   },
   {
     icon: FiBookOpen,
     title: 'Skills Development',
-    desc: 'SETA-approved accredited training programmes leading to nationally recognised certificates — giving offenders practical skills to improve their employment opportunities after release.',
+    desc: 'SETA-approved accredited training programmes leading to nationally recognised certificates, giving offenders practical skills to improve their employment opportunities after release.',
     href: '/programmes',
   },
   {
     icon: FiMusic,
     title: 'Recreation & Culture',
-    desc: 'Traditional Zulu dancing, Isicathamiya and cultural expression give participants pride, identity and a sense of belonging — powerful alternatives to gang affiliation.',
+    desc: 'Traditional Zulu dancing, Isicathamiya and cultural expression give participants and supporters a sense of pride, identity and belonging, powerful alternatives to gang affiliation.',
     href: '/programmes',
   },
   {
@@ -36,13 +35,6 @@ const pillars = [
     desc: 'Through family workshops, mentorship, employer partnerships and post-release support, ROTSTAR helps offenders successfully reintegrate into their families and communities.',
     href: '/programmes',
   },
-]
-
-const stats = [
-  { value: 150, suffix: '+', label: 'Participants', icon: FiUsers },
-  { value: 4, suffix: '', label: 'Core Programmes', icon: FiAward },
-  { value: 90, suffix: '%', label: 'SA Repeat Offending Rate', icon: FiShield },
-  { value: 1, suffix: '', label: 'Community at a Time', icon: FiHeart },
 ]
 
 const values = [
@@ -58,7 +50,6 @@ const values = [
 const factors = [
   'Gangsterism',
   'Drug Abuse',
-  'Unemployment',
   'Limited Skills Training',
   'Poor Reintegration',
   'Lack of Positive Rehabilitation Programmes',
@@ -164,21 +155,13 @@ export default function HomePage() {
       <section className="py-28 px-8 sm:px-12 bg-dcs-green">
         <div className="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-20 items-center">
           <FadeIn direction="right">
-            <div className="relative rounded-2xl overflow-hidden aspect-[4/3]">
+            <div className="relative rounded-2xl overflow-hidden aspect-[4/3] bg-white">
               <Image
-                src="/images/rotstar.jpeg"
+                src="/images/rotstar2.jpeg"
                 alt="ROTSTAR NPC"
                 fill
-                className="object-cover"
+                className="object-contain p-8"
               />
-              <div className="absolute inset-0 bg-gradient-to-t from-charcoal/50 to-transparent" />
-              <div className="absolute bottom-5 left-5 right-5">
-                <div className="inline-block px-4 py-2 bg-prison-orange/90 rounded-md">
-                  <span className="font-heading font-bold text-cream text-xs tracking-wider uppercase">
-                    Changing Lives. Building Futures.
-                  </span>
-                </div>
-              </div>
             </div>
           </FadeIn>
 
@@ -261,7 +244,7 @@ export default function HomePage() {
                 Our Four Pillars
               </h2>
               <p className="mt-6 font-body text-cream/60 max-w-2xl text-lg leading-relaxed text-center">
-                We fight gangsterism, narcotics and despair with something more powerful — purpose, structure and belonging.
+                We combat the negative influence of gangsterism and drug abuse with positive group sports, training and recreational activities.
               </p>
             </div>
           </FadeIn>
@@ -292,26 +275,6 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* ─── STATS BANNER ─────────────────────────────────────────────────── */}
-      <section className="py-24 px-8 sm:px-12 bg-charcoal border-y border-dcs-green/20">
-        <div className="max-w-7xl mx-auto grid grid-cols-2 lg:grid-cols-4 gap-12 lg:gap-16">
-          {stats.map((stat, i) => {
-            const Icon = stat.icon
-            return (
-              <FadeIn key={stat.label} delay={i * 0.1} className="text-center">
-                <div className="flex justify-center mb-6">
-                  <Icon className="text-dcs-gold" size={36} />
-                </div>
-                <div className="font-heading font-black text-5xl sm:text-6xl text-cream">
-                  <AnimatedCounter target={stat.value} suffix={stat.suffix} />
-                </div>
-                <p className="mt-4 font-body text-sm text-cream/50 tracking-wide">{stat.label}</p>
-              </FadeIn>
-            )
-          })}
-        </div>
-      </section>
-
       {/* ─── PROGRAMMES PREVIEW ───────────────────────────────────────────── */}
       <section className="py-28 px-8 sm:px-12 bg-dcs-green-dark">
         <div className="max-w-7xl mx-auto">
@@ -335,22 +298,22 @@ export default function HomePage() {
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-10">
             {[
               {
-                img: '/images/sport-2.jpg',
+                img: '/images/sports2.jpeg',
                 tag: 'Active',
                 title: 'Soccer, Netball & Volleyball',
                 desc: 'Organised sports teams and leagues inside correctional facilities. We seek sponsors for equipment, team kits and competition hosting.',
               },
               {
-                img: '/images/training-1.jpg',
+                img: '/images/desk.jpeg',
                 tag: 'Accredited',
                 title: 'SETA-Approved Skills Training',
-                desc: 'Carpentry, plumbing, welding, electrical, computer literacy and more — nationally recognised certificates giving offenders real employment prospects.',
+                desc: 'Carpentry, plumbing, welding, electrical, computer literacy and more, nationally recognised certificates giving offenders real employment prospects.',
               },
               {
-                img: '/images/rotstar2.jpeg',
+                img: '/images/Zulu-dance3.jpeg',
                 tag: 'Cultural',
                 title: 'Traditional Zulu Dancing & Isicathamiya',
-                desc: 'Cultural expression gives participants pride, identity and belonging — replacing destructive gang identity with heritage and achievement.',
+                desc: 'Cultural expression gives participants pride, identity and belonging, replacing destructive gang identity with heritage and achievement.',
               },
             ].map((prog, i) => (
               <FadeIn key={prog.title} delay={i * 0.12}>
@@ -419,7 +382,8 @@ export default function HomePage() {
               Together We Can Transform Lives
             </h2>
             <p className="font-body text-cream/70 text-lg leading-relaxed mb-4 max-w-2xl">
-              Every contribution helps keep offenders away from gangsterism and narcotics.
+              Every contribution helps keep offenders actively involved in positive forms of rehabilitation,
+              steering them away from gangsterism and substance abuse.
             </p>
             <p className="font-body text-cream/60 text-base leading-relaxed mb-10 max-w-2xl">
               Together we can transform Correctional Centres into positive learning environments where offenders

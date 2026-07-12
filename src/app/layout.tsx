@@ -24,7 +24,7 @@ export const metadata: Metadata = {
     template: '%s | ROTSTAR NPC',
   },
   description:
-    'ROTSTAR NPC rehabilitates offenders through sports, training and recreation — keeping them away from gangsterism, narcotics and negative behaviour while restoring families and building safer communities in South Africa.',
+    'ROTSTAR NPC rehabilitates offenders through sports, training and recreation, keeping them away from gangsterism, narcotics and negative behaviour while restoring families and building safer communities in South Africa.',
   keywords: [
     'rehabilitation', 'offenders', 'sports', 'training', 'recreation',
     'South Africa', 'correctional services', 'NPO', 'NPC',

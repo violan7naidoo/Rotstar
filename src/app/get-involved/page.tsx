@@ -51,7 +51,7 @@ export default function GetInvolvedPage() {
               Help Restore <span className="text-dcs-gold">Lives</span>
             </h1>
             <p className="font-body text-cream/70 text-xl max-w-2xl leading-relaxed">
-              There are many ways to support ROTSTAR NPC. Every contribution — financial, professional or personal — helps transform lives and build safer communities.
+              There are many ways to support ROTSTAR NPC. Every contribution, financial, professional or personal, helps transform lives and build safer communities.
             </p>
           </FadeIn>
         </div>
@@ -84,7 +84,7 @@ export default function GetInvolvedPage() {
                 icon: FiUsers,
                 title: 'Volunteer',
                 color: 'dcs-gold',
-                desc: 'Share your time, skills and passion. Whether you coach sport, teach computer skills, offer mentorship or help with administration — your hours make a real difference inside.',
+                desc: 'Share your time, skills and passion. Whether you coach sport, teach computer skills, offer mentorship or help with administration, your hours make a real difference inside.',
                 cta: 'Volunteer With Us',
                 href: '/contact',
               },
@@ -92,7 +92,7 @@ export default function GetInvolvedPage() {
                 icon: FiBriefcase,
                 title: 'Corporate Partner',
                 color: 'dcs-green-light',
-                desc: 'Businesses can support our mission through sponsorships, event partnerships, employee volunteering days and collaborative community projects — with Section 18A tax benefits.',
+                desc: 'Businesses can support our mission through sponsorships, event partnerships, employee volunteering days and collaborative community projects, with Section 18A tax benefits.',
                 cta: 'View Packages',
                 href: '/sponsorship',
               },
@@ -169,7 +169,7 @@ export default function GetInvolvedPage() {
               <span className="text-prison-orange font-heading font-bold text-sm tracking-[0.3em] uppercase">Volunteer Roles</span>
               <h2 className="font-heading font-black text-4xl sm:text-5xl text-cream mt-5">We Need Your Skills</h2>
               <p className="mt-4 font-body text-cream/60 max-w-xl mx-auto">
-                Volunteers with any of these skills are welcome. No experience in corrections required — just a genuine desire to make a difference.
+                Volunteers with any of these skills are welcome. No experience in corrections required, just a genuine desire to make a difference.
               </p>
             </div>
           </FadeIn>
@@ -206,7 +206,7 @@ export default function GetInvolvedPage() {
             Together We Can Reduce Repeat Offending
           </h2>
           <p className="font-body text-cream/70 mb-8 max-w-2xl mx-auto">
-            Join ROTSTAR NPC today. Whether you give R100 or R40,000 — whether you coach a soccer team or sponsor a competition — you are directly fighting gangsterism, narcotics and crime in South African communities.
+            Join ROTSTAR NPC today. Whether you give R100 or R40,000, whether you coach a soccer team or sponsor a competition, you are directly fighting gangsterism, narcotics and crime in South African communities.
           </p>
           <div className="flex flex-wrap justify-center gap-4">
             <Link href="/contact" className="inline-flex items-center gap-3 px-8 py-4 bg-prison-orange hover:bg-prison-orange-light text-cream font-heading font-black text-sm tracking-widest uppercase rounded-lg transition-all duration-200 hover:shadow-[0_0_30px_rgba(212,90,0,0.5)]">

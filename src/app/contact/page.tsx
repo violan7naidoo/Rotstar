@@ -207,13 +207,13 @@ export default function ContactPage() {
                 </div>
 
                 {/* Phone */}
-                <a href="tel:0310076955" className="flex items-center gap-4 group mb-5">
+                <a href="tel:0310076950" className="flex items-center gap-4 group mb-5">
                   <div className="w-10 h-10 rounded-xl bg-prison-orange/15 border border-prison-orange/25 flex items-center justify-center group-hover:bg-prison-orange/25 transition-colors duration-200 shrink-0">
                     <FiPhone className="text-prison-orange" size={18} />
                   </div>
                   <div>
                     <p className="font-heading font-bold text-xs text-cream/40 tracking-widest uppercase mb-0.5">Phone</p>
-                    <p className="font-body text-cream group-hover:text-prison-orange transition-colors duration-200">031 007 6955</p>
+                    <p className="font-body text-cream group-hover:text-prison-orange transition-colors duration-200">031 007 6950</p>
                   </div>
                 </a>
 

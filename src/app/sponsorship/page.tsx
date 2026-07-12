@@ -6,7 +6,7 @@ import { FiArrowRight, FiCheck } from 'react-icons/fi'
 
 export const metadata: Metadata = {
   title: 'Sponsorship & Partnerships | ROTSTAR NPC',
-  description: 'Support ROTSTAR NPC. Every sponsorship helps transform lives — reduce gangsterism, reduce drug abuse, develop employable skills and build safer communities.',
+  description: 'Support ROTSTAR NPC. Every sponsorship helps transform lives: reduce gangsterism, reduce drug abuse, develop employable skills and build safer communities.',
 }
 
 const waysToDonate = [
@@ -93,13 +93,13 @@ const events = [
     title: 'Zulu Dance Competition',
     date: 'November/December 2026',
     need: 'R40,000',
-    desc: 'A landmark cultural event inside correctional facilities. This competition introduces ROTSTAR to inmates and Correctional Services management — your sponsorship launches the programme.',
+    desc: 'A landmark cultural event inside correctional facilities. This competition introduces ROTSTAR to inmates and Correctional Services management, your sponsorship launches the programme.',
   },
   {
     title: 'Family Day',
     date: 'November 2026',
     need: 'Sponsors Welcome',
-    desc: 'Reconnecting incarcerated parents with their children. One of our most impactful events — proven to reduce the emotional pain that drives re-offending.',
+    desc: 'Reconnecting incarcerated parents with their children. One of our most impactful events, proven to reduce the emotional pain that drives re-offending.',
   },
   {
     title: 'Soccer League & Teams',
@@ -118,7 +118,7 @@ export default function SponsorshipPage() {
         style={{ paddingTop: '10rem', paddingBottom: '7rem' }}
       >
         <div className="absolute inset-0">
-          <Image src="/images/event-2.jpg" alt="ROTSTAR sponsorship" fill className="object-cover" />
+          <Image src="/images/sports3.jpeg" alt="ROTSTAR sponsorship" fill className="object-cover" />
           <div className="absolute inset-0 bg-gradient-to-r from-charcoal/95 via-charcoal/85 to-dcs-green-dark/60" />
         </div>
         <div className="relative max-w-7xl mx-auto">
@@ -223,7 +223,7 @@ export default function SponsorshipPage() {
                 Choose Your Level of Impact
               </h2>
               <p className="mt-4 font-body text-cream/60 max-w-xl mx-auto">
-                All packages include a Section 18A tax certificate once approved. Custom packages available — contact us to discuss.
+                All packages include a Section 18A tax certificate once approved. Custom packages available, contact us to discuss.
               </p>
             </div>
           </FadeIn>

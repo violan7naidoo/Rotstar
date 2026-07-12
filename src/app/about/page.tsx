@@ -6,14 +6,14 @@ import { FiArrowRight } from 'react-icons/fi'
 
 export const metadata: Metadata = {
   title: 'About ROTSTAR NPC',
-  description: 'Learn about ROTSTAR NPC — our story, mission, vision and commitment to rehabilitating offenders through Sports, Training and Recreation in South Africa.',
+  description: 'Learn about ROTSTAR NPC, our story, mission, vision and commitment to Rehabilitating Offenders Through Sports, Training and Recreation in South Africa.',
 }
 
 const values = [
   { label: 'Integrity', desc: 'We operate with honesty and transparency in everything we do.' },
-  { label: 'Respect', desc: 'Every individual deserves dignity regardless of their past.' },
-  { label: 'Accountability', desc: 'We take responsibility for our actions and our outcomes.' },
-  { label: 'Hope', desc: 'We believe every story can be rewritten — no one is beyond change.' },
+  { label: 'Respect', desc: 'Every offender deserves dignity regardless of their past.' },
+  { label: 'Accountability', desc: 'Offenders must take responsibility for their actions and rehabilitation.' },
+  { label: 'Hope', desc: 'We believe every story can be rewritten, no one is beyond change.' },
   { label: 'Compassion', desc: 'We approach our work with empathy, patience and genuine care.' },
   { label: 'Community Partnership', desc: 'Change happens when communities, families and institutions work together.' },
   { label: 'Personal Growth', desc: 'We invest in the full development of every participant.' },
@@ -41,8 +41,8 @@ export default function AboutPage() {
               About <span className="text-prison-orange">ROTSTAR</span> NPC
             </h1>
             <p className="font-body text-cream/70 text-xl max-w-2xl leading-relaxed">
-              A registered South African Non-Profit Company committed to rehabilitating offenders through Sports,
-              Training and Recreation — because every individual deserves an opportunity to rebuild their life.
+              A registered South African Non-Profit Company committed to, Rehabilitating Offenders Through Sports,
+              Training And Recreation, because every individual deserves an opportunity to rebuild their life.
             </p>
           </FadeIn>
         </div>
@@ -52,13 +52,8 @@ export default function AboutPage() {
       <section className="py-28 px-8 sm:px-12 bg-charcoal">
         <div className="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-24 items-center">
           <FadeIn direction="right">
-            <div className="relative rounded-2xl overflow-hidden aspect-[4/3]">
-              <Image src="/images/rotstar.jpeg" alt="ROTSTAR story" fill className="object-cover" />
-              <div className="absolute inset-0 bg-gradient-to-t from-charcoal/50 to-transparent" />
-              <div className="absolute bottom-6 left-6 right-6 p-5 rounded-xl bg-charcoal/80 backdrop-blur-sm border border-dcs-green/30">
-                <p className="font-heading font-black text-cream text-sm">NPC Reg: 2026/499219/08</p>
-                <p className="font-body text-cream/50 text-xs mt-1">NPO Registration in Progress</p>
-              </div>
+            <div className="relative rounded-2xl overflow-hidden aspect-[4/3] bg-white">
+              <Image src="/images/rotstar.jpeg" alt="ROTSTAR story" fill className="object-contain p-8" />
             </div>
           </FadeIn>
 
@@ -74,9 +69,11 @@ export default function AboutPage() {
               trapped offenders in a cycle of repeat offending.
             </p>
             <p className="font-body text-cream/70 leading-relaxed mb-6">
-              Determined to change his own life, he began creating positive group activities that encouraged
+              Determined to change his own life, he envisioned creating positive group activities that encouraged
               teamwork, discipline and hope while steering offenders away from negative influences. These
-              experiences inspired the creation of ROTSTAR NPC.
+              experiences inspired the creation of ROTSTAR NPC, along with a Board of Directors who are passionate
+              about this cause because they have all experienced the downward spiral of family and friends who
+              have, at some point, been incarcerated.
             </p>
             <p className="font-body text-cream/70 leading-relaxed mb-10">
               Today, ROTSTAR is dedicated to rehabilitating offenders through Sports, Training and Recreation
@@ -112,18 +109,25 @@ export default function AboutPage() {
               programmes</strong> leading to nationally recognised certificates, giving offenders practical skills
               to improve their employment opportunities after release.
             </p>
-            <p className="font-body text-cream/70 leading-relaxed">
+            <p className="font-body text-cream/70 leading-relaxed mb-6">
               We further recognise that successful rehabilitation extends beyond the Correctional Centre. Through
               partnerships with families, communities, employers, government departments, accredited training
               providers and sponsors, ROTSTAR supports offenders as they reintegrate into society and build
               productive, law-abiding lives.
             </p>
+            <p className="font-body text-cream/70 leading-relaxed">
+              ROTSTAR&apos;s Sports and Recreational programmes are designed to positively impact the entire
+              offender population, not only those participating in the activities. By encouraging offenders to
+              support their teams, celebrate achievements, and share in the excitement of competitions and events,
+              ROTSTAR creates a positive atmosphere that promotes hope, unity, relaxation, and constructive
+              engagement. This helps shift attention away from gangsterism, drug abuse, violence, and other
+              negative aspects of incarceration while fostering a culture of rehabilitation.
+            </p>
           </FadeIn>
 
           <FadeIn direction="left">
-            <div className="relative rounded-2xl overflow-hidden aspect-[4/3]">
-              <Image src="/images/rotstar2.jpeg" alt="ROTSTAR programmes" fill className="object-cover" />
-              <div className="absolute inset-0 bg-gradient-to-t from-charcoal/50 to-transparent" />
+            <div className="relative rounded-2xl overflow-hidden aspect-[4/3] bg-white">
+              <Image src="/images/rotstar2.jpeg" alt="ROTSTAR programmes" fill className="object-contain p-8" />
             </div>
           </FadeIn>
         </div>
@@ -201,7 +205,7 @@ export default function AboutPage() {
       <section className="py-16 px-8 sm:px-12 bg-charcoal-mid">
         <div className="max-w-7xl mx-auto">
           <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
-            {['/images/hero-2.jpg', '/images/community-1.jpg', '/images/training-1.jpg', '/images/event-1.jpg'].map((img, i) => (
+            {['/images/hero-2.jpg', '/images/community-1.jpg', '/images/training-1.jpg', '/images/Zulu-dance.jpeg'].map((img, i) => (
               <FadeIn key={img} delay={i * 0.08}>
                 <div className="relative aspect-square rounded-xl overflow-hidden">
                   <Image src={img} alt="ROTSTAR programme" fill className="object-cover hover:scale-105 transition-transform duration-500" />
@@ -213,23 +217,6 @@ export default function AboutPage() {
         </div>
       </section>
 
-      {/* CTA */}
-      <section className="py-28 px-8 sm:px-12 bg-dcs-green text-center">
-        <FadeIn>
-          <h2 className="font-heading font-black text-4xl text-cream mb-6">Join Our Mission</h2>
-          <p className="font-body text-cream/70 mb-10 max-w-xl mx-auto">
-            Partner with ROTSTAR NPC today and become part of lasting, measurable change in South Africa.
-          </p>
-          <div className="flex flex-wrap justify-center gap-4">
-            <Link href="/get-involved" className="inline-flex items-center gap-3 px-8 py-4 bg-prison-orange hover:bg-prison-orange-light text-cream font-heading font-black text-sm tracking-widest uppercase rounded-lg transition-all duration-200 hover:shadow-[0_0_30px_rgba(212,90,0,0.5)]">
-              Donate Now <FiArrowRight size={16} />
-            </Link>
-            <Link href="/contact" className="inline-flex items-center gap-3 px-8 py-4 bg-transparent border-2 border-cream/30 hover:border-cream/70 hover:bg-cream/5 text-cream font-heading font-black text-sm tracking-widest uppercase rounded-lg transition-all duration-200">
-              Contact Us <FiArrowRight size={16} />
-            </Link>
-          </div>
-        </FadeIn>
-      </section>
     </>
   )
 }
