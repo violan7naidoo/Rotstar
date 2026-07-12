@@ -1,6 +1,7 @@
 'use client'
 
 import { useState, useEffect } from 'react'
+import Image from 'next/image'
 import Link from 'next/link'
 import { usePathname } from 'next/navigation'
 import { HiMenu, HiX } from 'react-icons/hi'
@@ -43,11 +44,8 @@ export default function Navbar() {
 
           {/* Logo */}
           <Link href="/" className="flex items-center gap-3 group shrink-0">
-            <div className="relative">
-              <div className="w-11 h-11 rounded-full bg-dcs-green border-2 border-prison-orange flex items-center justify-center group-hover:border-dcs-gold transition-colors duration-300">
-                <span className="text-cream font-heading font-black text-sm tracking-wider">RS</span>
-              </div>
-              <div className="absolute -top-1 -right-1 w-3 h-3 rounded-full bg-prison-orange group-hover:bg-dcs-gold transition-colors duration-300" />
+            <div className="relative w-11 h-11 shrink-0">
+              <Image src="/images/logo transparent.png" alt="ROTSTAR NPC" fill className="object-contain" />
             </div>
             <div className="flex flex-col leading-none">
               <span className="font-heading font-black text-xl text-cream tracking-widest">ROTSTAR</span>
@@ -55,7 +53,7 @@ export default function Navbar() {
             </div>
           </Link>
 
-          {/* Desktop nav — 7 links with generous spacing */}
+          {/* Desktop nav, 7 links with generous spacing */}
           <nav className="hidden lg:flex items-center gap-8">
             {navLinks.map((link) => (
               <Link

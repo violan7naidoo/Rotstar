@@ -15,34 +15,6 @@ export default function Footer() {
   return (
     <footer className="bg-charcoal border-t border-dcs-green/30">
 
-      {/* CTA Strip */}
-      <div className="bg-dcs-green py-24 px-8 sm:px-12">
-        <div className="max-w-7xl mx-auto flex flex-col items-center text-center gap-8">
-          <div>
-            <h3 className="font-heading font-black text-2xl text-cream text-center">
-              Together We Can Transform Lives
-            </h3>
-            <p className="text-cream/70 mt-3 font-body text-center">
-              Every contribution helps keep offenders away from gangsterism and narcotics.
-            </p>
-          </div>
-          <div className="flex flex-wrap justify-center gap-3">
-            <Link
-              href="/get-involved"
-              className="inline-flex items-center gap-3 px-8 py-4 bg-prison-orange hover:bg-prison-orange-light text-cream font-heading font-black text-sm tracking-widest uppercase rounded-lg transition-all duration-200 hover:shadow-[0_0_30px_rgba(212,90,0,0.5)]"
-            >
-              Donate Today
-            </Link>
-            <Link
-              href="/sponsorship"
-              className="inline-flex items-center gap-3 px-8 py-4 bg-transparent border-2 border-cream/30 hover:border-cream/70 hover:bg-cream/5 text-cream font-heading font-black text-sm tracking-widest uppercase rounded-lg transition-all duration-200"
-            >
-              Become a Partner
-            </Link>
-          </div>
-        </div>
-      </div>
-
       {/* Main footer */}
       <div className="max-w-7xl mx-auto px-8 sm:px-12 py-28 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 lg:gap-16">
 
@@ -98,7 +70,7 @@ export default function Footer() {
               'Skills Development',
               'Substance Abuse Recovery',
               'Family Reintegration',
-              'Father-Child Reconnection',
+              'Parent-Child Reconnection',
               'Community Reintegration',
             ].map((item) => (
               <li key={item} className="font-body text-sm text-cream/60 flex items-center gap-2">
@@ -116,12 +88,12 @@ export default function Footer() {
           </h4>
           <div className="space-y-4">
             <a
-              href="tel:0310076955"
+              href="tel:0310076950"
               className="flex items-start gap-3 group"
             >
               <FiPhone className="text-prison-orange mt-0.5 shrink-0" size={16} />
               <span className="font-body text-sm text-cream/60 group-hover:text-cream transition-colors duration-200">
-                031 007 6955
+                031 007 6950
               </span>
             </a>
             <a
