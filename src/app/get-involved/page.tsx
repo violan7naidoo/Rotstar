@@ -2,7 +2,15 @@ import type { Metadata } from 'next'
 import Image from 'next/image'
 import Link from 'next/link'
 import FadeIn from '@/components/ui/FadeIn'
-import { FiArrowRight, FiHeart, FiUsers, FiBriefcase } from 'react-icons/fi'
+import { FiArrowRight, FiHeart, FiUsers, FiBriefcase, FiCreditCard } from 'react-icons/fi'
+
+const bankDetails = [
+  { label: 'Bank', value: 'First National Bank (FNB)' },
+  { label: 'Account Name', value: 'ROTSTAR NPC' },
+  { label: 'Account Type', value: 'Gold Business Account' },
+  { label: 'Account Number', value: '63216244094' },
+  { label: 'Branch Code', value: '250655' },
+]
 
 export const metadata: Metadata = {
   title: 'Get Involved',
@@ -148,11 +156,32 @@ export default function GetInvolvedPage() {
           </div>
 
           <FadeIn delay={0.4}>
-            <div className="mt-16 p-10 rounded-2xl bg-charcoal/50 border border-dcs-green/20 text-center">
-              <p className="font-body text-cream/60 mb-7">Ready to donate? Contact us to arrange a donation, bank transfer or EFT payment.</p>
-              <Link href="/contact" className="inline-flex items-center gap-3 px-6 py-3 bg-prison-orange hover:bg-prison-orange-light text-cream font-heading font-black text-sm tracking-widest uppercase rounded-lg transition-all duration-200 hover:shadow-[0_0_30px_rgba(212,90,0,0.5)]">
-                Make a Donation <FiArrowRight size={16} />
-              </Link>
+            <div className="mt-16 p-10 rounded-2xl bg-charcoal/50 border border-dcs-green/20">
+              <div className="flex items-center gap-3 mb-7 justify-center">
+                <FiCreditCard className="text-prison-orange" size={22} />
+                <h3 className="font-heading font-black text-2xl text-cream text-center">Donate via EFT / Bank Transfer</h3>
+              </div>
+              <div className="max-w-md mx-auto grid grid-cols-1 gap-3 mb-8">
+                {bankDetails.map((detail) => (
+                  <div
+                    key={detail.label}
+                    className="flex items-center justify-between gap-4 px-5 py-3.5 rounded-lg bg-charcoal/60 border border-dcs-green/15"
+                  >
+                    <span className="font-heading font-bold text-xs text-cream/40 tracking-widest uppercase">{detail.label}</span>
+                    <span className="font-body text-cream text-sm font-semibold">{detail.value}</span>
+                  </div>
+                ))}
+              </div>
+              <p className="font-body text-cream/60 text-center mb-7">
+                Please use your name or organisation as the payment reference, and email proof of payment to{' '}
+                <a href="mailto:donations@rotstar.org" className="text-prison-orange hover:text-prison-orange-light transition-colors duration-200">donations@rotstar.org</a>{' '}
+                for a Section 18A tax certificate.
+              </p>
+              <div className="text-center">
+                <Link href="/contact" className="inline-flex items-center gap-3 px-6 py-3 bg-prison-orange hover:bg-prison-orange-light text-cream font-heading font-black text-sm tracking-widest uppercase rounded-lg transition-all duration-200 hover:shadow-[0_0_30px_rgba(212,90,0,0.5)]">
+                  Contact Us <FiArrowRight size={16} />
+                </Link>
+              </div>
             </div>
           </FadeIn>
         </div>

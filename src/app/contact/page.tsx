@@ -25,6 +25,14 @@ const emails = [
   { address: 'sponsorships@rotstar.org', label: 'Sponsorships' },
 ]
 
+const bankDetails = [
+  { label: 'Bank', value: 'First National Bank (FNB)' },
+  { label: 'Account Name', value: 'ROTSTAR NPC' },
+  { label: 'Account Type', value: 'Gold Business Account' },
+  { label: 'Account Number', value: '63216244094' },
+  { label: 'Branch Code', value: '250655' },
+]
+
 function ContactForm() {
   const [submitted, setSubmitted] = useState(false)
   const { register, handleSubmit, formState: { errors } } = useForm<FormData>()
@@ -255,6 +263,19 @@ export default function ContactPage() {
                     <span className="text-cream/50">Province</span>
                     <span className="text-cream font-semibold">KwaZulu-Natal</span>
                   </div>
+                </div>
+              </div>
+
+              {/* Banking details */}
+              <div className="p-8 rounded-xl bg-dcs-green/10 border border-dcs-green/25">
+                <h3 className="font-heading font-bold text-cream mb-4">Banking Details</h3>
+                <div className="space-y-2 text-sm font-body">
+                  {bankDetails.map((detail) => (
+                    <div key={detail.label} className="flex justify-between">
+                      <span className="text-cream/50">{detail.label}</span>
+                      <span className="text-cream font-semibold">{detail.value}</span>
+                    </div>
+                  ))}
                 </div>
               </div>
 
