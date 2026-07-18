@@ -110,6 +110,10 @@ const programmes = [
       'Social support network building',
       'Reduced risk of repeat offending',
     ],
+    callout: {
+      title: 'No One Left Behind',
+      body: 'On Family Day, not every offender has a visitor waiting for them. For those without family able to attend, the day can bring deep sadness and depression, watching others reunite while feeling forgotten. ROTSTAR is committed to making sure no one is left behind, offering every participant care, encouragement and a sense of belonging, family or not.',
+    },
     sponsorNote: 'Sponsor our Family Day events and help restore bonds between parents and children.',
   },
 ]
@@ -175,6 +179,13 @@ export default function ProgrammesPage() {
                   <h2 className="font-heading font-black text-3xl sm:text-4xl text-cream mt-5 mb-4">{prog.title}</h2>
                   <p className="font-body text-cream font-semibold text-lg leading-relaxed mb-7">{prog.lead}</p>
                   <p className="font-body text-cream/65 leading-relaxed mb-8">{prog.desc}</p>
+
+                  {prog.callout && (
+                    <div className="p-5 rounded-xl bg-prison-orange/10 border border-prison-orange/30 mb-8">
+                      <p className="font-heading font-black text-prison-orange text-sm tracking-widest uppercase mb-2">{prog.callout.title}</p>
+                      <p className="font-body text-sm text-cream/70 leading-relaxed">{prog.callout.body}</p>
+                    </div>
+                  )}
 
                   <h3 className="font-heading font-bold text-cream text-sm tracking-wider uppercase mb-4 border-b border-dcs-green/30 pb-2">
                     Activities &amp; Focus Areas

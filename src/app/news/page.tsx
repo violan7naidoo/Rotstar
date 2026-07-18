@@ -22,8 +22,8 @@ const articles = [
     img: '/images/community-1.jpg',
     category: 'Events',
     date: 'June 2026',
-    title: 'Family Day Coming in November: Reconnecting Parents and Children',
-    excerpt: 'ROTSTAR is organising a Family Day event for November 2026. This powerful initiative reconnects incarcerated parents with their children, one of the most effective tools for reducing the emotional trauma that drives re-offending.',
+    title: 'Family Day Coming in November: No One Left Behind',
+    excerpt: 'ROTSTAR is organising a Family Day event for November 2026, reconnecting incarcerated parents with their children. For offenders without visiting family, this day can bring deep sadness and depression, so ROTSTAR is committed to making sure no one is left behind on the day.',
     href: '#',
   },
   {

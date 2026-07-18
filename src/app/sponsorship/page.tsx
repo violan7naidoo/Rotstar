@@ -96,10 +96,10 @@ const events = [
     desc: 'A landmark cultural event inside correctional facilities. This competition introduces ROTSTAR to inmates and Correctional Services management, your sponsorship launches the programme.',
   },
   {
-    title: 'Family Day',
+    title: 'Family Day: No One Left Behind',
     date: 'November 2026',
     need: 'Sponsors Welcome',
-    desc: 'Reconnecting incarcerated parents with their children. One of our most impactful events, proven to reduce the emotional pain that drives re-offending.',
+    desc: 'Reconnecting incarcerated parents with their children. For offenders whose families cannot attend, the day often brings deep sadness and depression, watching others reunite while they are left waiting. Your sponsorship helps us make sure no one is left behind.',
   },
   {
     title: 'Soccer League & Teams',

@@ -1,5 +1,10 @@
 import Link from 'next/link'
 import { FiPhone, FiMail, FiMapPin } from 'react-icons/fi'
+import { FaFacebookF } from 'react-icons/fa'
+
+const socialLinks = [
+  { href: 'https://www.facebook.com/share/1bJtJU7wYh/', label: 'Facebook', icon: FaFacebookF },
+]
 
 const quickLinks = [
   { href: '/about', label: 'About ROTSTAR' },
@@ -32,9 +37,23 @@ export default function Footer() {
           <p className="font-body text-sm text-cream/60 leading-relaxed mb-6">
             Rehabilitating Offenders Through Sports, Training And Recreation. Building hope, restoring lives, strengthening communities.
           </p>
-          <div className="space-y-1 text-xs text-cream/40 font-body">
+          <div className="space-y-1 text-xs text-cream/40 font-body mb-6">
             <p>NPC Reg: 2026/499219/08</p>
             <p>NPO Registration: Application in Progress</p>
+          </div>
+          <div className="flex gap-3">
+            {socialLinks.map((social) => (
+              <a
+                key={social.label}
+                href={social.href}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label={social.label}
+                className="w-9 h-9 rounded-full bg-dcs-green/10 border border-dcs-green/30 flex items-center justify-center text-cream/60 hover:text-cream hover:bg-prison-orange hover:border-prison-orange transition-colors duration-200"
+              >
+                <social.icon size={14} />
+              </a>
+            ))}
           </div>
         </div>
 
