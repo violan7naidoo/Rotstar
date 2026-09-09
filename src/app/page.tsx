@@ -2,6 +2,7 @@ import type { Metadata } from 'next'
 import Image from 'next/image'
 import Link from 'next/link'
 import FadeIn from '@/components/ui/FadeIn'
+import ConceptImage from '@/components/ui/ConceptImage'
 import { FiArrowRight, FiBookOpen, FiMusic } from 'react-icons/fi'
 import { GiFamilyHouse } from 'react-icons/gi'
 import { MdOutlineSportsSoccer } from 'react-icons/md'
@@ -61,12 +62,12 @@ export default function HomePage() {
       {/* ─── HERO ─────────────────────────────────────────────────────────── */}
       <section className="relative min-h-screen flex items-center overflow-hidden">
         <div className="absolute inset-0">
-          <Image
+          <ConceptImage
             src="/images/hero-1.jpg"
             alt="ROTSTAR rehabilitation programme"
-            fill
             className="object-cover object-center"
-            priority
+            preload
+            variant="caption"
           />
           <div className="absolute inset-0 bg-gradient-to-r from-charcoal via-charcoal/85 to-dcs-green-dark/60" />
           <div className="absolute inset-0 bg-gradient-to-t from-charcoal/80 via-transparent to-transparent" />
@@ -319,10 +320,9 @@ export default function HomePage() {
               <FadeIn key={prog.title} delay={i * 0.12}>
                 <div className="group rounded-xl overflow-hidden bg-charcoal-mid border border-dcs-green/20 hover:border-dcs-gold/30 transition-all duration-300 h-full flex flex-col">
                   <div className="relative aspect-video overflow-hidden">
-                    <Image
+                    <ConceptImage
                       src={prog.img}
                       alt={prog.title}
-                      fill
                       className="object-cover group-hover:scale-105 transition-transform duration-500"
                     />
                     <div className="absolute top-3 left-3">

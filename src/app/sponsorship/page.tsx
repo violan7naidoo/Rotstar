@@ -1,7 +1,7 @@
 import type { Metadata } from 'next'
-import Image from 'next/image'
 import Link from 'next/link'
 import FadeIn from '@/components/ui/FadeIn'
+import ConceptImage from '@/components/ui/ConceptImage'
 import { FiArrowRight, FiCheck } from 'react-icons/fi'
 
 export const metadata: Metadata = {
@@ -91,19 +91,19 @@ const packages = [
 const events = [
   {
     title: 'Zulu Dance Competition',
-    date: 'November/December 2026',
+    date: 'Upcoming Event',
     need: 'R40,000',
     desc: 'A landmark cultural event inside correctional facilities. This competition introduces ROTSTAR to inmates and Correctional Services management, your sponsorship launches the programme.',
   },
   {
     title: 'Family Day: No One Left Behind',
-    date: 'November 2026',
+    date: 'Upcoming Event',
     need: 'Sponsors Welcome',
     desc: 'Reconnecting incarcerated parents with their children. For offenders whose families cannot attend, the day often brings deep sadness and depression, watching others reunite while they are left waiting. Your sponsorship helps us make sure no one is left behind.',
   },
   {
     title: 'Soccer League & Teams',
-    date: 'Ongoing 2026',
+    date: 'Ongoing',
     need: 'Equipment & Kit Sponsors',
     desc: 'Organised soccer teams inside facilities need kits, boots, balls and league hosting. Your sponsorship puts sport in the hands of offenders who need it most.',
   },
@@ -118,7 +118,7 @@ export default function SponsorshipPage() {
         style={{ paddingTop: '10rem', paddingBottom: '7rem' }}
       >
         <div className="absolute inset-0">
-          <Image src="/images/sports3.jpeg" alt="ROTSTAR sponsorship" fill className="object-cover" />
+          <ConceptImage src="/images/sports3.jpeg" alt="ROTSTAR sponsorship" className="object-cover" variant="caption" />
           <div className="absolute inset-0 bg-gradient-to-r from-charcoal/95 via-charcoal/85 to-dcs-green-dark/60" />
         </div>
         <div className="relative max-w-7xl mx-auto">
@@ -290,7 +290,7 @@ export default function SponsorshipPage() {
         <div className="max-w-7xl mx-auto">
           <FadeIn>
             <div className="text-center mb-20">
-              <span className="text-prison-orange font-heading font-bold text-sm tracking-[0.3em] uppercase">2026 Events</span>
+              <span className="text-prison-orange font-heading font-bold text-sm tracking-[0.3em] uppercase">Upcoming Events</span>
               <h2 className="font-heading font-black text-4xl sm:text-5xl text-cream mt-5">
                 Sponsor a Specific Event
               </h2>

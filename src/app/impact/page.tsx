@@ -2,6 +2,7 @@ import type { Metadata } from 'next'
 import Image from 'next/image'
 import Link from 'next/link'
 import FadeIn from '@/components/ui/FadeIn'
+import ConceptImage from '@/components/ui/ConceptImage'
 import AnimatedCounter from '@/components/ui/AnimatedCounter'
 import { FiArrowRight } from 'react-icons/fi'
 
@@ -13,7 +14,7 @@ export const metadata: Metadata = {
 const stats = [
   { value: 150, suffix: '+', label: 'Programme Participants', desc: 'Individuals reached through our sports and training initiatives' },
   { value: 3, suffix: '', label: 'Core Programmes', desc: 'Sport, skills development and family reintegration' },
-  { value: 5, suffix: '', label: 'Events Planned for 2026', desc: 'Soccer leagues, dance competitions and Family Days' },
+  { value: 5, suffix: '', label: 'Upcoming Events Planned', desc: 'Soccer leagues, dance competitions and Family Days' },
   { value: 150, suffix: '+', label: 'Offenders Directly Impacted', desc: 'Lives being changed through structured rehabilitation' },
 ]
 
@@ -160,7 +161,11 @@ export default function ImpactPage() {
       >
         <div className="max-w-7xl mx-auto">
           <FadeIn>
-            <h2 className="font-heading font-black text-3xl text-cream mb-8 text-center">In Action</h2>
+            <h2 className="font-heading font-black text-3xl text-cream mb-4 text-center">Our Vision in Pictures</h2>
+            <p className="font-body text-cream/55 text-sm text-center max-w-2xl mx-auto mb-8 leading-relaxed">
+              The images below are AI-generated concept illustrations of what ROTSTAR programmes will look like inside
+              correctional centres. They do not show actual events, participants or sponsors.
+            </p>
           </FadeIn>
           <div className="grid grid-cols-2 md:grid-cols-3 gap-4">
             {[
@@ -173,7 +178,7 @@ export default function ImpactPage() {
             ].map((img, i) => (
               <FadeIn key={img} delay={i * 0.07}>
                 <div className="relative aspect-square rounded-xl overflow-hidden group">
-                  <Image src={img} alt="ROTSTAR in action" fill className="object-cover group-hover:scale-105 transition-transform duration-500" />
+                  <ConceptImage src={img} alt="ROTSTAR programmes as we envision them" className="object-cover group-hover:scale-105 transition-transform duration-500" variant="compact" />
                   <div className="absolute inset-0 bg-dcs-green/10 group-hover:bg-transparent transition-all duration-300" />
                 </div>
               </FadeIn>

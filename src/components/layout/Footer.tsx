@@ -1,6 +1,7 @@
 import Link from 'next/link'
 import { FiPhone, FiMail, FiMapPin } from 'react-icons/fi'
 import { FaFacebookF } from 'react-icons/fa'
+import { HiSparkles } from 'react-icons/hi2'
 
 const socialLinks = [
   { href: 'https://www.facebook.com/share/1bJtJU7wYh/', label: 'Facebook', icon: FaFacebookF },
@@ -138,6 +139,18 @@ export default function Footer() {
               Corporate sponsors may qualify for tax benefits. Contact us for details.
             </p>
           </div>
+        </div>
+      </div>
+
+      {/* Image disclaimer */}
+      <div className="border-t border-dcs-green/20 px-8 sm:px-12 py-6">
+        <div className="max-w-7xl mx-auto flex items-start gap-3">
+          <HiSparkles className="text-dcs-gold shrink-0 mt-0.5" size={16} aria-hidden="true" />
+          <p className="font-body text-xs text-cream/50 leading-relaxed">
+            <span className="text-cream/75 font-semibold">About the images on this website:</span> pictures showing
+            ROTSTAR programmes, events, branded kit and banners are AI-generated concept illustrations of the vision we
+            are working towards. They do not show actual ROTSTAR events, participants, facilities or sponsors.
+          </p>
         </div>
       </div>
 

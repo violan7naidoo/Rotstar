@@ -2,6 +2,7 @@ import type { Metadata } from 'next'
 import Image from 'next/image'
 import Link from 'next/link'
 import FadeIn from '@/components/ui/FadeIn'
+import ConceptImage from '@/components/ui/ConceptImage'
 import { FiArrowRight } from 'react-icons/fi'
 
 export const metadata: Metadata = {
@@ -208,7 +209,7 @@ export default function AboutPage() {
             {['/images/hero-2.jpg', '/images/community-1.jpg', '/images/training-1.jpg', '/images/Zulu-dance.jpeg'].map((img, i) => (
               <FadeIn key={img} delay={i * 0.08}>
                 <div className="relative aspect-square rounded-xl overflow-hidden">
-                  <Image src={img} alt="ROTSTAR programme" fill className="object-cover hover:scale-105 transition-transform duration-500" />
+                  <ConceptImage src={img} alt="ROTSTAR programme" className="object-cover hover:scale-105 transition-transform duration-500" variant="compact" />
                   <div className="absolute inset-0 bg-dcs-green/10 hover:bg-transparent transition-all duration-300" />
                 </div>
               </FadeIn>

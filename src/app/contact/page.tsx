@@ -1,8 +1,8 @@
 'use client'
 
-import Image from 'next/image'
 import Link from 'next/link'
 import FadeIn from '@/components/ui/FadeIn'
+import ConceptImage from '@/components/ui/ConceptImage'
 import { FiPhone, FiMail, FiMapPin, FiArrowRight, FiSend } from 'react-icons/fi'
 import { useForm } from 'react-hook-form'
 import { useState } from 'react'
@@ -149,7 +149,7 @@ export default function ContactPage() {
         style={{ paddingTop: '10rem', paddingBottom: '7rem' }}
       >
         <div className="absolute inset-0">
-          <Image src="/images/hero-2.jpg" alt="Contact ROTSTAR" fill className="object-cover" />
+          <ConceptImage src="/images/hero-2.jpg" alt="Contact ROTSTAR" className="object-cover" variant="caption" />
           <div className="absolute inset-0 bg-gradient-to-r from-charcoal/95 via-charcoal/85 to-dcs-green-dark/60" />
         </div>
         <div className="relative max-w-7xl mx-auto">

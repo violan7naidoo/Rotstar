@@ -2,6 +2,7 @@ import type { Metadata } from 'next'
 import Image from 'next/image'
 import Link from 'next/link'
 import FadeIn from '@/components/ui/FadeIn'
+import ConceptImage from '@/components/ui/ConceptImage'
 import { FiArrowRight, FiCheck } from 'react-icons/fi'
 
 export const metadata: Metadata = {
@@ -85,13 +86,14 @@ const programmes = [
       'Competition experience and achievement',
       'Community pride and recognition',
     ],
-    sponsorNote: 'We need R40,000 to host our inaugural Zulu Dance Competition in November/December 2026.',
+    sponsorNote: 'We need R40,000 to host our inaugural Zulu Dance Competition, one of our upcoming events.',
   },
   {
     number: '04',
     title: 'Family & Community Reintegration',
     subtitle: 'Restoring Families & Communities',
     img: '/images/backround-slider-image.png',
+    graphic: true, // ROTSTAR logo artwork, not an AI concept photo
     lead: 'Successful rehabilitation extends beyond the Correctional Centre. ROTSTAR works with families, communities and employers to ensure offenders return to society ready to contribute productively.',
     desc: 'A person who is reconnected with their family, who has children waiting for them, employers ready to take them on and communities prepared to accept them, is a person with every reason not to return to prison. ROTSTAR builds these bridges before release, not after.',
     activities: [
@@ -127,7 +129,7 @@ export default function ProgrammesPage() {
         style={{ paddingTop: '10rem', paddingBottom: '7rem' }}
       >
         <div className="absolute inset-0">
-          <Image src="/images/sports3.jpeg" alt="ROTSTAR programmes" fill className="object-cover" />
+          <ConceptImage src="/images/sports3.jpeg" alt="ROTSTAR programmes" className="object-cover" variant="caption" />
           <div className="absolute inset-0 bg-gradient-to-r from-charcoal/95 via-charcoal/85 to-dcs-green-dark/60" />
         </div>
         <div className="relative max-w-7xl mx-auto">
@@ -159,7 +161,11 @@ export default function ProgrammesPage() {
               {/* Image */}
               <FadeIn direction={idx % 2 === 0 ? 'right' : 'left'}>
                 <div className="relative rounded-2xl overflow-hidden aspect-[4/3] sticky top-28">
-                  <Image src={prog.img} alt={prog.title} fill className="object-cover" />
+                  {prog.graphic ? (
+                    <Image src={prog.img} alt={prog.title} fill className="object-cover" />
+                  ) : (
+                    <ConceptImage src={prog.img} alt={prog.title} className="object-cover" position="top-right" />
+                  )}
                   <div className="absolute inset-0 bg-gradient-to-t from-charcoal/70 to-transparent" />
                   <div className="absolute top-4 left-4">
                     <span className="font-heading font-black text-7xl text-white/10">{prog.number}</span>

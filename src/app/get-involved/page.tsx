@@ -1,7 +1,7 @@
 import type { Metadata } from 'next'
-import Image from 'next/image'
 import Link from 'next/link'
 import FadeIn from '@/components/ui/FadeIn'
+import ConceptImage from '@/components/ui/ConceptImage'
 import { FiArrowRight, FiHeart, FiUsers, FiBriefcase, FiCreditCard } from 'react-icons/fi'
 
 const bankDetails = [
@@ -46,7 +46,7 @@ export default function GetInvolvedPage() {
         style={{ paddingTop: '10rem', paddingBottom: '7rem' }}
       >
         <div className="absolute inset-0">
-          <Image src="/images/community-1.jpg" alt="Get involved with ROTSTAR" fill className="object-cover" />
+          <ConceptImage src="/images/community-1.jpg" alt="Get involved with ROTSTAR" className="object-cover" variant="caption" />
           <div className="absolute inset-0 bg-gradient-to-r from-charcoal/95 via-charcoal/85 to-dcs-green-dark/60" />
         </div>
         <div className="relative max-w-7xl mx-auto">
